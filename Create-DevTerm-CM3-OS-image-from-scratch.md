@@ -64,7 +64,7 @@ The following files changed
 * /etc/lightdm/pi-greeter.conf 
 * /home/pi/.config/pcmanfm/LXDE-pi/desktop-items-0.conf 
 
-Delete wallpaper address temple.jpg,change the desktop_bg color to #202020   
+Delete wallpaper address `temple.jpg`,change the `desktop_bg` color to `#202020`   
 change `/etc/hostname` to clockworkpi  
 in `/boot/cmdline.txt` ,add `fbcon=rotate:1`, remove `quiet` 
 
