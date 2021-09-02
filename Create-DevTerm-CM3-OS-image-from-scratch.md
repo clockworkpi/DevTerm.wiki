@@ -65,8 +65,8 @@ The following files changed
 * /home/pi/.config/pcmanfm/LXDE-pi/desktop-items-0.conf 
 
 Delete wallpaper address temple.jpg,change the desktop_bg color to #202020   
-change /etc/hostname to clockworkpi
-in /boot/cmdline.txt ,add `fbcon=rotate:1`, remove `quiet` 
+change `/etc/hostname` to clockworkpi
+in `/boot/cmdline.txt` ,add `fbcon=rotate:1`, remove `quiet` 
 
 ### Now quit the chroot env
 ```
