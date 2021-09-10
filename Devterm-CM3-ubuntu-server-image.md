@@ -59,12 +59,12 @@ xrandr --output DSI-1 --rotate right
 EOF'
 ```
 
-`sudo reboot`
-
-
 `sudo apt-get install tasksel`
 
+
 ### Outside chroot
+
+dd img to sd card
 
 `sudo tasksel` to select desktop env
 
