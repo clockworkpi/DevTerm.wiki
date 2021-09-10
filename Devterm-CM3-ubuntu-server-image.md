@@ -39,7 +39,10 @@ echo "deb https://raw.githubusercontent.com/clockworkpi/apt/main/debian/ stable 
 sudo apt update && sudo apt install devterm-thermal-printer devterm-keyboard-firmware devterm-fan-temp-daemon-rpi devterm-thermal-printer-cups devterm-kernel-rpi devterm-audio-patch devterm-backlight-rpi -y
 
 ```
+
 ```
+mkdir /etc/lightdm/lightdm.conf.d/ -p
+
 sudo bash -c 'cat <<EOF >/etc/lightdm/lightdm.conf.d/99-cpi.conf 
 [SeatDefaults]
 
