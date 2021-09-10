@@ -1,4 +1,6 @@
-ubuntu-21.04-preinstalled-server-armhf+raspi.img
+### Img file
+
+[ubuntu-21.04-preinstalled-server-armhf+raspi.img](https://cdimage.ubuntu.com/releases/21.04/release/ubuntu-21.04-preinstalled-server-armhf+raspi.img.xz)
 
 ### Prepare
 Edit /boot/cmdline.txt and /etc/fstab of this img   
