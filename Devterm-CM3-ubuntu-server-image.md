@@ -28,3 +28,5 @@ sudo bash -c 'cat << EOF > etc/X11/Xsession.d/100custom_xrandr
 xrandr --output DSI-1 --rotate right
 EOF'
 ```
+
+`sudo reboot`
