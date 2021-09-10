@@ -61,6 +61,7 @@ EOF'
 
 `sudo apt-get install tasksel`
 
+`sudo mv /lib/firmware/brcm/brcmfmac43456-sdio.raspberrypi,400.txt lib/firmware/brcm/brcmfmac43456-sdio.txt`
 
 ### Outside chroot
 
