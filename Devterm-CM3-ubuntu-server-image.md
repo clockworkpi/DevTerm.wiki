@@ -30,3 +30,9 @@ EOF'
 ```
 
 `sudo reboot`
+
+
+`sudo apt-get install tasksel`
+
+`sudo tasksel` to select desktop env
+
