@@ -9,3 +9,22 @@ echo "deb https://raw.githubusercontent.com/clockworkpi/apt/main/debian/ stable 
 sudo apt update && sudo apt install devterm-thermal-printer devterm-keyboard-firmware devterm-fan-temp-daemon-rpi devterm-thermal-printer-cups devterm-kernel-rpi devterm-audio-patch devterm-backlight-rpi -y
 
 ```
+```
+sudo bash -c 'cat <<EOF >/etc/lightdm/lightdm.conf.d/99-cpi.conf 
+[SeatDefaults]
+
+greeter-setup-script=/etc/lightdm/setup.sh
+EOF'
+
+sudo bash -c 'cat <<EOF >/etc/lightdm/setup.sh
+#!/bin/bash
+xrandr --output DSI-1 --rotate right
+exit 0
+EOF'
+
+sudo chmod +x /etc/lightdm/setup.sh
+
+sudo bash -c 'cat << EOF > etc/X11/Xsession.d/100custom_xrandr
+xrandr --output DSI-1 --rotate right
+EOF'
+```
