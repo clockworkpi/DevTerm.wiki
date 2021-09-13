@@ -72,7 +72,9 @@ EOF'
 
 ### Outside chroot
 
-dd img to sd card
+dd img to sd card  
+power on CM3 
+config the network  
 
-`sudo tasksel` to select desktop env
+`sudo tasksel` to select desktop env to install 
 
