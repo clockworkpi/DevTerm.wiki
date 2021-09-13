@@ -67,6 +67,9 @@ EOF'
 
 `sudo cp -f /lib/firmware/brcm/brcmfmac43456-sdio.raspberrypi,400.txt /lib/firmware/brcm/brcmfmac43456-sdio.txt`
 
+`sudo apt install wiringpi`
+`sudo ln -s /lib/arm-linux-gnueabihf/libwiringPi.so.2 /lib/arm-linux-gnueabihf/libwiringPi.so`
+
 ### Outside chroot
 
 dd img to sd card
