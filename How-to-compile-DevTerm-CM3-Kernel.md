@@ -1,7 +1,7 @@
 ## Get kernel
 1. git://github.com/raspberrypi/linux.git
 1. git checkout remotes/origin/rpi-4.19.y
-1. git apply [devterm-4.19_v0.1,patch](https://mega.nz/file/4Z0ExK4K#4RwZPs5b1DESj93N5TMRjm-BkrLRQ26QJm_SSbmSNok)
+1. git apply [devterm-4.19_v0.1.patch](https://mega.nz/file/4Z0ExK4K#4RwZPs5b1DESj93N5TMRjm-BkrLRQ26QJm_SSbmSNok)
 
 ## Compile
 ```
