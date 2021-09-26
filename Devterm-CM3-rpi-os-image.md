@@ -74,5 +74,5 @@ Add `dtparam=audio=on` to solve the problem of no sound card under HDMI
 ##### /boot/cmdline.txt ,add fbcon=rotate:1, remove quiet 
 
 ### Image download url
-https://mega.nz/file/FV1wyC4A#PJJhEpzb6kk28GTKPcRS8qikviQDo7igCNHfItamCOo
-4740f676b838d3ff1299b2147f062729 2021-05-07-raspios-buster-armhf-full_devterm.7z
+https://forum.clockworkpi.com/t/devterm-os-cm3-image-files/7151/1
+
