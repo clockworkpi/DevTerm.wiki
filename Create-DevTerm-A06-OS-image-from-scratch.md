@@ -90,7 +90,7 @@ EOF'
 ### additional software
 ```
 sudo apt remove celluloid mpv 
-sudo apt install -y arandr chromium-browser vlc cpupower-gui
+sudo apt install -y arandr chromium-browser vlc cpupower-gui xfce4-power-manager
 ```
 ### /etc/default/apport 
 `enable=0`
