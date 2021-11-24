@@ -20,7 +20,7 @@ sudo bash -c 'cat <<EOF >/etc/profile.d/ibus.sh
 export XIM_PROGRAM=ibus
 export XIM=ibus
 export XMODIFIERS=@im=ibus
-export GTK_IM_MODULE=xim
+export GTK_IM_MODULE=ibus
 export QT_IM_MODULE=ibus
 EOF'
 ```
