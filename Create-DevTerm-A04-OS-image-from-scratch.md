@@ -184,7 +184,7 @@ Terminal=false
 NoDisplay=true
 EOF'
 ```
-## gdm3 background and hide poweroff,suspend
+### gdm3 background and hide poweroff,suspend
 In `/etc/gdm3/greeter.dconf-defaults `
 ```
 ...
