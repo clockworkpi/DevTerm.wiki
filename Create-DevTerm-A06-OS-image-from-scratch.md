@@ -7,6 +7,8 @@ the Armbian build process will fail on some packages downloading  or mirrors con
 The entire operation requires a certain experience in linux  
 be careful  
 
+**This wiki maybe outdated since armbian build system is always updating , so don't panic**
+
 # Build armbian image for A06
 ```
 cd ~
