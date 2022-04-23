@@ -1,3 +1,7 @@
+**This wiki maybe outdated since armbian build system is always updating , so don't panic**
+
+
+
 # Generate the prototype os image
 ```
 cd ~
