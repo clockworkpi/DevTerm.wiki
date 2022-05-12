@@ -60,6 +60,7 @@ otherwises, the boot will hang
 
 
 ## u-boot.toc1
+```
 [opensbi]
 file = fw_dynamic.bin
 addr = 0x40000000
@@ -69,7 +70,7 @@ addr = 0x44000000
 [u-boot]
 file = u-boot.bin
 addr = 0x4a000000
-
+```
 ```
 pushd u-boot
 cp ${PATH_TO_TOC1_CFG}/toc1.cfg ${PATH_TO_OPENSBI}/fw_dynamic.bin .
