@@ -113,11 +113,12 @@ dd if=/dev/zero bs=$MEGA count=1024 of=disk.img
 echo -e "o\nn\np\n2\n69632\n319487\nn\np\n3\n319488\n1320959\nn\np\n4\n1320960\n\n\nt\n2\nc\na\n3\n\nw" | fdisk disk.img
 fdisk -l disk.img
 ```
+```
 sudo losetup --show -f -P disk.img #/dev/loop1
 sudo mkfs.vfat /dev/loop1p2
 sudo mkfs.ext4 /dev/loop1p3
 sudo mkfs.ext4 /dev/loop1p4
-
+```
 
 # Download ubuntu riscv image for rootfs
 
