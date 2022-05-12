@@ -60,6 +60,9 @@ otherwises, the boot will hang
 
 
 ## u-boot.toc1
+
+**toc1.cfg**
+
 ```
 [opensbi]
 file = fw_dynamic.bin
