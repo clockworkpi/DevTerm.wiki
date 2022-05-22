@@ -414,7 +414,7 @@ tar zxvf final_official_2.50.tar.gz
 cd WiringPi-final_official_2.50/
 cp ../DevTerm/Code/patch/d1/wiringCP0325.patch .
 git apply wiringCP0325.patch
-./build
+sudo ./build
 #Choice: 2
 
 ```
