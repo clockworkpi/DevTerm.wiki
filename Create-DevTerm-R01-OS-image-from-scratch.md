@@ -412,8 +412,8 @@ git clone https://github.com/clockworkpi/DevTerm.git
 wget https://github.com/WiringPi/WiringPi/archive/refs/tags/final_official_2.50.tar.gz
 tar zxvf final_official_2.50.tar.gz 
 cd WiringPi-final_official_2.50/
-cp ../DevTerm/Code/patch/d1/wiringCP0325.patch .
-git apply wiringCP0325.patch
+cp ../DevTerm/Code/patch/d1/wiringCP0329.patch .
+git apply wiringCP0329.patch
 sudo ./build
 #Choice: 2
 
