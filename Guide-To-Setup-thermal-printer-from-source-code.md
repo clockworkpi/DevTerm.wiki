@@ -2,7 +2,7 @@
 Before everything
 We assume that you have a Devterm with stock os running  
 and a little bit of Linux compiling experience   
-know how to install packages through `apt` 
+know how to install packages through package manager like apt    
 
 
 ## CM3 or CM4 
