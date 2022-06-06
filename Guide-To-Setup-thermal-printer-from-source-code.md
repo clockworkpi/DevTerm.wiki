@@ -30,7 +30,7 @@ sudo ./build
 #Choice: 2
 ```
 
-# Compile thermal printer code
+# Compile thermal printer driver code
 ```
 git clone https://github.com/clockworkpi/DevTerm.git
 cd DevTerm/Code/thermal_printer
