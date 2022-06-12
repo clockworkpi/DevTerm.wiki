@@ -436,3 +436,6 @@ extlinux.conf.cpi.bak
 replace extlinux.conf  with extlinux.conf.cpi.bak
 
 the **extlinux.conf.cpi.bak** is for this kind of situation
+
+# Hints
+https://forum.clockworkpi.com/t/r01-os-early-hints/8636  
