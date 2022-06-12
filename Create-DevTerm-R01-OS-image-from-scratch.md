@@ -264,6 +264,7 @@ sudo chroot .
 now we are in chroot  
 ```
 touch /etc/cloud/cloud-init.disabled
+apt remove update-notifier-common  
 apt-get update && apt-get purge needrestart
 ```
 then edit `/etc/apt/source.list`, replace all hirsute to devel 
