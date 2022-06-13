@@ -84,7 +84,7 @@ sudo rm -rf root/.bash_history
 cd -
 sudo umount /mnt/p2/boot
 sudo umount /mnt/p2
-
+sudo losetup -D /dev/loop0 #assume loop0
 ```
 
 ### Flash the image to SD card 
