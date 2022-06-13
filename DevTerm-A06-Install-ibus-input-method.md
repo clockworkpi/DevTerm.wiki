@@ -27,5 +27,4 @@ EOF'
 
 `sudo reboot `
 
-然后 顶部菜单右上角 右键单击 ibus图标，
-选择 preferences ,添加(Add) pinyin输入法，默认是 super+空格 开启输入法
+Then right-click the ibus icon in the upper right corner of the top menu, select preferences, add (Add) pinyin input method, the default is super+space to enable the input method
