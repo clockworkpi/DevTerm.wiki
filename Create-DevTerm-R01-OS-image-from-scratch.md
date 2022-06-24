@@ -367,7 +367,7 @@ echo "deb https://raw.githubusercontent.com/clockworkpi/apt/main/debian/ stable 
 
 apt update
 
-apt install devterm-audio-patch devterm-backlight-cpi devterm-fan-temp-daemon-rpi devterm-keyboard-firmware devterm-thermal-printer devterm-thermal-printer-cups devterm-wiringpi-cpi
+apt install devterm-audio-patch devterm-backlight-cpi devterm-keyboard-firmware devterm-thermal-printer devterm-thermal-printer-cups devterm-wiringpi-cpi
 ```
 
 ## Get out chroot
