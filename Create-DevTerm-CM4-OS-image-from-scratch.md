@@ -1,5 +1,6 @@
 ## Intro
-The image based on raspberry pi os   
+The image based on raspberry pi os  
+for raspberry pi cm4 with devterm cm4 adapter  
 and it is better to run a Ubuntu 21.04 in a VirtualBox to do all the jobs  
 The entire operation requires a certain experience in linux  
 be careful  
@@ -90,6 +91,4 @@ sudo losetup -D /dev/loop0 #assume loop0
 ### Flash the image to SD card 
 * Linux
 `sudo dd if=2021-05-07-raspios-buster-armhf-full.img of=/dev/sdX bs=8M status=progress`
-
-
 
