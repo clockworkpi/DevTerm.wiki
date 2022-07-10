@@ -1,3 +1,9 @@
+# System
+ubuntu 22.04 gcc8.4.0
+```
+sudo apt install gcc-8 gcc-8-aarch64-linux-gnu gcc-8-arm-linux-gnueabihf
+```
+
 # Download patch
 ```
 git clone https://github.com/clockworkpi/DevTerm.git
