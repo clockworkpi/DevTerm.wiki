@@ -18,7 +18,6 @@ rm modules/lib/modules/*/build
 rm modules/lib/modules/*/source
 
 mkdir output
-mkdir output
 mkdir output/boot
 mkdir output/lib/modules -p
 mkdir output/boot/overlays
