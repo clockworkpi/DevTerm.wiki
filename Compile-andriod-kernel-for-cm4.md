@@ -47,3 +47,7 @@ sudo umount /mnt/p1
 sudo losetup -D /dev/loop0
 
 ```
+
+#  Reference Url
+* https://github.com/android-rpi/kernel_manifest
+* https://github.com/android-rpi/device_arpi_rpi4
