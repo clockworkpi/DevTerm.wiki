@@ -23,7 +23,7 @@ to be
 cd ~/data/github/lineage-rpi/android_kernel_brcm_rpi
 ```
 
-create m.sh with content like:
+create **m.sh** with content like:
 
 ```
 #!/bin/bash
@@ -37,6 +37,7 @@ ARCH=arm64 CROSS_COMPILE=aarch64-linux-androidkernel- make Image dtbs -j1
 ```
 chmod +x m.sh
 ./m.sh # start kernel compile
+```
 
 # Replace files
 copy bcm2711-rpi-400.dtb  bcm2711-rpi-4-b.dtb  bcm2711-rpi-cm4.dtb  bcm2711-rpi-cm4s.dtb
