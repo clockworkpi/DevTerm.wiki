@@ -40,7 +40,11 @@ chmod +x m.sh
 ```
 
 # Replace files
-copy bcm2711-rpi-400.dtb,bcm2711-rpi-4-b.dtb,bcm2711-rpi-cm4.dtb,bcm2711-rpi-cm4s.dtb
+copy 
+* bcm2711-rpi-400.dtb
+* bcm2711-rpi-4-b.dtb
+* bcm2711-rpi-cm4.dtb
+* bcm2711-rpi-cm4s.dtb  
 from `~/data/github/lineage-rpi/android_kernel_brcm_rpi/arch/arm64/boot/dts/broadcom/` to lineage os image boot partition
 
 copy `~/data/github/lineage-rpi/android_kernel_brcm_rpi/arch/arm64/boot/Image` to to lineage os image boot partition
