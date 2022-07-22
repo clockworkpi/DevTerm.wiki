@@ -45,3 +45,6 @@ from `~/data/github/lineage-rpi/android_kernel_brcm_rpi/arch/arm64/boot/dts/broa
 copy `~/data/github/lineage-rpi/android_kernel_brcm_rpi/arch/arm64/boot/Image` to to lineage os image boot partition
 
 copy `~/data/github/lineage-rpi/android_kernel_brcm_rpi/arch/arm64/boot/dts/overlays/vc4-kms-v3d.dtbo` to to lineage os image boot partition/overlays
+
+# Kernel config
+https://gist.github.com/cuu/92bfa28a9b6de421834e5f9f408a12a4
