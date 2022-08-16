@@ -124,6 +124,12 @@ sudo apt install -y arandr chromium-browser vlc cpupower-gui xfce4-power-manager
 ### /etc/default/apport 
 `enable=0`
 
+### ssh banner fix 
+/etc/update-motd.d/10-armbian-header
+```
+.... sed 's/Banana Pi/BPi/' | sed 's/Clockworkpi A06/Clockworkpi/')
+
+```
 
 # Quit Chroot
 ```
