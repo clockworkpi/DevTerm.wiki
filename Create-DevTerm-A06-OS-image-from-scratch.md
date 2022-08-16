@@ -74,6 +74,11 @@ bootlogo=false
 extraargs= fbcon=rotate:1
 ...
 ```
+### run password wizard
+```
+sh /etc/profile.d/armbian-check-first-login.sh
+```
+set **root** password,create default user **cpi** with password **cpi**  
 
 ### autologin
 ```
@@ -115,11 +120,7 @@ sudo apt install -y arandr chromium-browser vlc cpupower-gui xfce4-power-manager
 ```
 ### /etc/default/apport 
 `enable=0`
-### run password wizard
-```
-sh /etc/profile.d/armbian-check-first-login.sh
-```
-set **root** password,create default user **cpi** with password **cpi**  
+
 
 # Quit Chroot
 ```
