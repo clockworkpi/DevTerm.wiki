@@ -194,3 +194,8 @@ then umount again
 # Flash the image to SD card
 * Linux  
 `sudo dd if=Armbian_21.08.0-trunk_Clockworkpi-a06_focal_current_5.10.55_xfce_desktop.img  of=/dev/sdX bs=8M status=progress`
+
+
+# Ubuntu 2104 Hirsute went offline 
+fix:
+https://forum.clockworkpi.com/t/hirsute-went-offline-late-july-2022-how-to-manage/8770/3
