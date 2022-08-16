@@ -59,6 +59,7 @@ sh /etc/profile.d/armbian-check-first-login.sh
 ```
 ### Install kernel
 ```
+sudo apt update
 sudo apt install -y devterm-kernel-current-cpi-a04
 apt install -y xfce4-power-manager
 touch /home/cpi/.first_start
