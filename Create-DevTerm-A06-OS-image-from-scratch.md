@@ -57,6 +57,7 @@ sudo chroot .
 
 ## Inside Chroot
 ```
+sudo apt update
 sudo apt install curl wget -y
 
 curl https://raw.githubusercontent.com/clockworkpi/apt/main/debian/KEY.gpg | sudo tee /etc/apt/trusted.gpg.d/clockworkpi.asc
