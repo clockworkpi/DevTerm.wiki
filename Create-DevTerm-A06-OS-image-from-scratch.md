@@ -155,7 +155,10 @@ sudo apt install -y arandr chromium-browser vlc cpupower-gui xfce4-power-manager
   </property>
 </channel>
 ```
-
+### Default wallpaper 
+```
+/usr/share/backgrounds/xfce/xfce-verticals.png
+```  
 # Quit Chroot
 ```
 exit
