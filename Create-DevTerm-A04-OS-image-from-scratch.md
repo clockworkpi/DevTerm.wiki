@@ -154,7 +154,7 @@ sudo touch /etc/ssh/sshd_not_to_be_run
 
 `sudo apt install ibus ibus-pinyin ibus-gtk ibus-gtk3 -y`
 ```
-cat <<EOF >~/.config/autostart/ibus.desktop
+cat <<EOF >/home/cpi/.config/autostart/ibus.desktop
 [Desktop Entry]
 Exec=ibus-daemon -drxR
 GenericName=IBus
