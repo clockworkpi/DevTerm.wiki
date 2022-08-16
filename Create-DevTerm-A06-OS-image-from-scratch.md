@@ -71,7 +71,7 @@ sudo apt install devterm-kernel-current-cpi-a06 devterm-fan-daemon-cpi-a06 devte
 ### /boot/ArmbianEnv.txt
 ```
 bootlogo=false
-extraargs=fbcon= rotate:1
+extraargs= fbcon=rotate:1
 ...
 ```
 
