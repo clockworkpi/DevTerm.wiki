@@ -61,7 +61,10 @@ sudo chroot .
 sh /etc/profile.d/armbian-check-first-login.sh
 ```
 set **root** password,create default user **cpi** with password **cpi**  
-
+```
+touch /home/cpi/.first_start
+chown cpi:cpi /home/cpi/.first_start
+```
 ### Install devterm software  
 ```
 sudo apt update
