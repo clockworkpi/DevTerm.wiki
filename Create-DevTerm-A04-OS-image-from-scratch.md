@@ -142,7 +142,7 @@ TERM=linux toilet -f standard -F metal $(echo $BOARD_NAME | sed 's/Orange Pi/OPi
 ### Install devterm packages
 ```
 sudo apt update
-sudo apt install devterm-wiringpi-cpi-a04 devterm-thermal-printer devterm-thermal-printer-cups  devterm-first-start-a04 devterm-fan-daemon-cpi-a04
+sudo apt install -y devterm-wiringpi-cpi-a04 devterm-thermal-printer devterm-thermal-printer-cups  devterm-first-start-a04 devterm-fan-daemon-cpi-a04
 
 ```
 ### Disable sshd
