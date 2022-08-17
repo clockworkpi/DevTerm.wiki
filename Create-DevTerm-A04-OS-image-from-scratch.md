@@ -218,6 +218,7 @@ sudo umount /mnt/p1/proc
 sudo umount /mnt/p1/sys
 ##clear bash 
 sudo rm -rf root/.bash_history
+cd -
 sudo umount /mnt/p1 
 sudo losetup -D /dev/loop11
 ```
