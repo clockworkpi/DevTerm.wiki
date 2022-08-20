@@ -75,7 +75,7 @@ echo "deb https://raw.githubusercontent.com/clockworkpi/apt/main/debian/ stable 
 
 sudo apt update
 sudo apt remove linux-image*
-sudo apt install devterm-kernel-current-cpi-a06 devterm-fan-daemon-cpi-a06 devterm-thermal-printer devterm-thermal-printer-cups devterm-wiringpi-cpi  devterm-first-start-a06
+sudo apt install devterm-kernel-current-cpi-a06 devterm-fan-daemon-cpi-a06 devterm-thermal-printer devterm-thermal-printer-cups devterm-wiringpi-cpi  devterm-first-start-a06 devterm-audio-patch
 ```
 
 ### /boot/ArmbianEnv.txt
