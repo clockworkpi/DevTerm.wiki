@@ -15,3 +15,4 @@ data - | 17 | PA11(USB_DM)
 
 can not have USB and usb-serial both ON
 
+![WechatIMG50](https://user-images.githubusercontent.com/523580/186061860-02efc332-eae9-4200-ae37-c312af5d0f96.jpeg)
