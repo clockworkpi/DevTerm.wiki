@@ -19,6 +19,11 @@ this will produce `bootloader_only_binaries/generic_boot20_pc13.bin`
 * Click connect on STM32cube programmer
 * flash it
 
+![2022-09-26_13-04](https://user-images.githubusercontent.com/523580/192197890-dcb6d6fc-0ef5-4870-b9d3-ae03fc5f5110.png)
+![2022-09-26_13-04_1](https://user-images.githubusercontent.com/523580/192197900-c7f8b448-3812-403f-b7b0-728248533790.png)
+
+
+
 # Flash Arudino 
 ## Arduino IDE
 * add stm32duino pacakage index: http://dan.drown.org/stm32duino/package_STM32duino_index.json  
