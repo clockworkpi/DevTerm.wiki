@@ -23,7 +23,7 @@ srec_cat bootloader_only_binaries/generic_boot20_pc13.bin -Binary -offset 0x0800
    [stm32cube programmer](https://www.st.com/en/development-tools/stm32cubeprog.html)
 
 * Put 1 ON in the back of keyboard
-* Connect keyboard with a usb-serial convert, in order of [IO MAP](https://github.com/clockworkpi/DevTerm/wiki/Keyboard-with-FPC-60pin-0.5mm)
+* Connect keyboard with a usb-serial convert by fpc, in order of [IO MAP](https://github.com/clockworkpi/DevTerm/wiki/Keyboard-with-FPC-60pin-0.5mm)
 * Click connect on STM32cube programmer
 * flash it
 
