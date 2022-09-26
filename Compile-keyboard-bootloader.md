@@ -52,8 +52,8 @@ srec_cat bootloader_only_binaries/generic_boot20_pc13.bin -Binary -offset 0x0800
 * Put 1 OFF in the back of keyboard
 * User arduino IDE to open [devterm_keyboard.ino](https://github.com/clockworkpi/DevTerm/blob/main/Code/devterm_keyboard/devterm_keyboard.ino)
 * flash it 
+![image](https://user-images.githubusercontent.com/523580/192199494-8778bfcc-fcff-4bd0-9f51-f034a080f981.png)
 
-![image](https://user-images.githubusercontent.com/523580/192197177-e069fb08-6f40-40cc-9d9e-129bf0a546a6.png)
 
 
 
