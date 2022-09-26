@@ -42,7 +42,7 @@ srec_cat bootloader_only_binaries/generic_boot20_pc13.bin -Binary -offset 0x0800
 * verbose all outputs:  
 ![image](https://user-images.githubusercontent.com/523580/192198967-d4738c42-897e-412a-b630-afab45d274c3.png)
 
-* Select upload method  
+* Select upload method ,board type is **Generic STM32F103R series **  
 ![image](https://user-images.githubusercontent.com/523580/192198991-9757e354-c8ec-4859-95e9-dba732773fb1.png)
 
 * Set cpu mhz to 48Mhz  
