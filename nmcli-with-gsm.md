@@ -20,7 +20,7 @@ mmcli -m 0 | grep "primary port"
 
 we can use **nmtui** to connect 4GNet
 
-here is reference arguments I've used for nmcli
+Here is reference arguments I've used for nmcli
 
 ```
 connection.id:                          Movistar
