@@ -30,10 +30,6 @@ mkdir build
 cd build
 cmake -DCMAKE_BUILD_TYPE=Release ..
 make
-```
-
-### Download the original game package (assuming the engine directory of git clone is in this path: ~/nxengine-evo): 
-```
 cd ~/nxengine-evo
 wget https://www.cavestory.org/downloads/cavestoryen.zip
 unzip cavestoryen.zip
@@ -43,7 +39,6 @@ cp CaveStory/Doukutsu.exe .
 cd build
 sudo make install
 ```
-
 
 ### Confirm that the original version can run normally: 
 `./nxengine-evo`
