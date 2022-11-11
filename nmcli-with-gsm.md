@@ -127,3 +127,6 @@ proxy.browser-only:                     no
 proxy.pac-url:                          --
 proxy.pac-script:                       --
 ```
+
+requires all ppp driver in kernel 
+Devices drivers ->Network device support
