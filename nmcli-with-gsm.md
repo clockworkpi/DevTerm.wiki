@@ -1,6 +1,7 @@
 My 4G modem
 
 ```
+mmcli -L
 /org/freedesktop/ModemManager1/Modem/0 [QUALCOMM INCORPORATED] SIMCOM_SIM7600G-H
 ```
 
