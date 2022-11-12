@@ -136,7 +136,7 @@ Devices drivers ->Network device support
 
 
 In order to use SIMCOM_SIM7600G-H to call or receive calls
-we have to blacklist some kernel models
+we have to blacklist some kernel modules
 
 ```
 $ cat /etc/modprobe.d/blacklist-qmi.conf
