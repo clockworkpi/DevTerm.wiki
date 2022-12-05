@@ -5,6 +5,10 @@ mmcli -L
 /org/freedesktop/ModemManager1/Modem/0 [QUALCOMM INCORPORATED] SIMCOM_SIM7600G-H
 ```
 
+## Enable modem
+```
+mmcli -m 0 - e
+```
 
 How to use nmcli to create a NetworkManager 4G connection 
 
