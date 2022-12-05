@@ -7,7 +7,7 @@ mmcli -L
 
 ## Enable modem
 ```
-mmcli -m 0 - e
+sudo mmcli -m 0 - e
 ```
 
 How to use nmcli to create a NetworkManager 4G connection 
