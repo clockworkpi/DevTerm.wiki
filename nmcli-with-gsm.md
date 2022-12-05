@@ -152,4 +152,17 @@ blacklist qmi_wwan
 blacklist cdc_wdm
 ```
 
+```
+mmcli -m 0 --messaging-list-sms
+
+mmcli -m 0  --voice-list-calls
+
+mmcli -m 0 --voice-create-call='number=xxxxxxxxxxxx'
+
+mmcli -m 0  --voice-list-calls
+
+mmcli -m 0 --start -o 0
+
+mmcli -m 0 --accept -o 1
+```
 
