@@ -149,7 +149,7 @@ on A06
 sudo apt install pppoe
 ```
 
-In order to use SIMCOM_SIM7600G-H to call or receive calls
+## In order to use SIMCOM_SIM7600G-H to call or receive calls
 we have to blacklist some kernel modules
 
 ```
