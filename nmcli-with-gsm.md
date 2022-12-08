@@ -141,8 +141,12 @@ proxy.pac-url:                          --
 proxy.pac-script:                       --
 ```
 
-requires all ppp driver in kernel 
-Devices drivers ->Network device support
+if nmcli can not start the gsm connection with errors like Ipv4 stack ,dual-stack addressing not supported by the modem  
+that means we need to re-compile the kernel   
+
+requires all ppp driver in kernel   
+**Devices drivers ->Network device support**  
+and compile as *, not module  
 
 on A06 
 ```
