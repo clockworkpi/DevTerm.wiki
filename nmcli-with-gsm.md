@@ -201,3 +201,12 @@ sudo gpio write 15 1
 sleep 5
 sudo gpio write 15 0
 ```
+# Enable ModemManager debug
+change /etc/systemd/system/dbus-org.freedesktop.ModemManager1.service
+add --debug after `/usr/sbin/ModemManager`
+then  
+```
+sudo systemctl daemon-reload
+sudo systemctl restart  ModemManager.service  
+```
+
