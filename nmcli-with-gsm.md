@@ -221,3 +221,37 @@ sudo systemctl daemon-reload
 sudo systemctl restart  ModemManager.service  
 ```
 
+## show audio levels
+```
+sudo mmcli -m 0 --command "AT+CLVL=?"
+response: '+CLVL: (0-5)'
+```
+## show current levels
+```
+sudo mmcli -m 0 --command "AT+CLVL?"
+response: '+CLVL: 4'
+```
+```
+sudo mmcli -m 0 --command "AT+CLVL=5"
+response: ''
+```
+```
+sudo mmcli -m 0 --command "AT+CLVL=10"
+error: command failed: 'GDBus.Error:org.freedesktop.ModemManager1.Error.MobileEquipment.Unknown: Unknown error'
+```
+
+## mute mic
+```
+sudo mmcli -m 0 --command "AT+CMUT=?"
+response: '+CMUT: (0-1)'
+```
+```
+sudo mmcli -m 0 --command "AT+CMUT?"
+response: '+CMUT: 0'
+```
+```
+Mute (but may need to be used during a call)
+sudo mmcli -m 0 --command "AT+CMUT=1"
+```
+
+no ring volume 
