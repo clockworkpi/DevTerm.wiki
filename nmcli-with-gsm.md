@@ -176,7 +176,7 @@ mmcli -m 0 --start -o 0
 mmcli -m 0 --accept -o 1
 ```
 
-# Powon 4G ext
+# Poweron 4G ext
 ```
 echo "pulling up gpio 34"
 sudo gpio mode 34 out
