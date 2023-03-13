@@ -255,3 +255,9 @@ sudo mmcli -m 0 --command "AT+CMUT=1"
 ```
 
 no ring volume 
+
+## Test signal 
+```
+sudo mmcli -m any --signal-setup=10 # 10secs to refresh   
+sudo mmcli -m any # to see signal quality
+```
