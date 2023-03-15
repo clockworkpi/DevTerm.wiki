@@ -203,7 +203,7 @@ sudo gpio write 15 0
 ```
 
 ## devterm 4G module
-POWER 42
+POWER 42  
 RESET 43
 
 # Enable ModemManager debug  
