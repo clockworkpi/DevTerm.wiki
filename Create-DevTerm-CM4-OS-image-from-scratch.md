@@ -69,7 +69,7 @@ Delete wallpaper address `temple.jpg`,change the `desktop_bg` color to `#202020`
 change `/etc/hostname` to clockworkpi  
 in `/boot/cmdline.txt` ,add `fbcon=rotate:1`, remove `quiet` 
 
-**Screen rotation**
+**Screen rotation**  
 change 
 ```
 /etc/skel/.config/monitors.xml 
