@@ -76,7 +76,7 @@ change
 /home/{pi,rpi-first-boot-wizard}/.config/monitors.xml 
 ```
 to be like
-```
+```xml
 <monitors version="2">
   <configuration>
     <logicalmonitor>
