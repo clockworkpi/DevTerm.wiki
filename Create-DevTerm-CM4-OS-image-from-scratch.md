@@ -103,7 +103,7 @@ to be like
   </configuration>
 </monitors>
 ```
-
+for uConsole, replace **480 to 720** in above **monitors.xml**
 
 ### Now quit the chroot env
 ```
