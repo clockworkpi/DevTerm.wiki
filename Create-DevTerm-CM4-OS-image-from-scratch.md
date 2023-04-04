@@ -30,7 +30,9 @@ curl https://raw.githubusercontent.com/clockworkpi/apt/main/debian/KEY.gpg | sud
 
 echo "deb https://raw.githubusercontent.com/clockworkpi/apt/main/debian/ stable main" | sudo tee -a /etc/apt/sources.list.d/clockworkpi.list
 
-sudo apt update && sudo apt install devterm-thermal-printer-cm4 devterm-fan-temp-daemon-cm4 devterm-thermal-printer-cups devterm-kernel-cm4-rpi devterm-audio-patch devterm-wiringpi-cm4-cpi -y
+sudo apt update && sudo apt install devterm-thermal-printer-cm4 devterm-fan-temp-daemon-cm4 devterm-kernel-cm4-rpi devterm-audio-patch devterm-wiringpi-cm4-cpi -y
+
+sudo apt install -y devterm-thermal-printer-cups
 ```
 **Config xrandr**
 ```
