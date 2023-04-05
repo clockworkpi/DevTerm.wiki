@@ -108,7 +108,7 @@ to be like
 for uConsole, replace **480 to 720** in above **monitors.xml**
 
 ### console rotation
-/boot/cmdline.txt   add **fbcon=rotate:1** in end of line 
+/boot/cmdline.txt   add **fbcon=rotate:1** in the end of 
 ```
 console=.........  fbcon=rotate:1
 
