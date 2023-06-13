@@ -2,7 +2,7 @@
 # Packages
 
 ```
-sudo apt install -y modemmmanager pppoe
+sudo apt install -y modemmmanager  network-manager  pppoe
 ```
 
 ## List modem
