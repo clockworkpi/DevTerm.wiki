@@ -33,6 +33,8 @@ or
 sudo nmcli connection up 4GNet  
 sudo nmcli connection down 4GNet
 ```
+if everything is right ,you will have your **ppp0**  in `sudo ifconfig`
+
 Here is reference arguments I've used for nmcli
 
 ```
