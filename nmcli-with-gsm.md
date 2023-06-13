@@ -6,7 +6,7 @@ sudo apt install -y modemmmanager  network-manager  pppoe
 ```
 
 
-# Poweron 4G ext(uconsole)
+# Power ON 4G ext(uconsole)
 ```
 echo "pulling up gpio 34"
 sudo gpio mode 34 out
