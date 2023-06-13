@@ -19,6 +19,9 @@ sudo gpio write 33 1
 sleep 5
 sudo gpio write 33 0
 echo "pulling back 33"
+sleep 10
+echo "done"
+
 ```
 ## cm4 version
 ```
