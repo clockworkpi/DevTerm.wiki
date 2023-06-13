@@ -1,4 +1,9 @@
-My 4G modem
+4G modem
+# Packages
+
+```
+sudo apt install -y modemmmanager pppoe
+```
 
 ## List modem
 ```
