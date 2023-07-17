@@ -205,3 +205,8 @@ https://forum.clockworkpi.com/t/hirsute-went-offline-late-july-2022-how-to-manag
 
 new os image: 26f52bfde573479960d8696f407d19b9 http://dl.clockworkpi.com/DevTerm_A06_v0.2h.img.bz2
 switched to ubuntu jammy ,LTS up to 2037
+
+# 2023 06 30 new kernel patch:
+https://github.com/clockworkpi/uConsole/tree/master/Code/patch/a06/20230630
+
+
