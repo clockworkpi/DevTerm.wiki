@@ -29,4 +29,5 @@ EOF'
 
 Then right-click the ibus icon in the upper right corner of the top menu  
 select preferences  
-add (Add) **pinyin** input method, the default is super+space to enable the input method
+add (Add) **pinyin** input method, the default is super+space to enable the input method  
+you can change the shortcut in **iBus Preferences**
